@@ -31,7 +31,7 @@ NT_STATUS_LOGON_FAILURE
 This confirmed that the SMB authentication requests were rejected by the target system.
 
 <p align="left">
-  <img src="password-spraying-images/kali.png" width="70%">
+  <img src="password-spraying-images/kali.png" width="100%">
 </p>
 
 *Figure 1 — Failed SMB authentication attempts against multiple Active Directory accounts from Kali Linux.*
@@ -57,7 +57,7 @@ The status code `0xc000006a` indicates that the authentication failed because of
 The Wazuh Agent installed on DC01 collected these events and forwarded them to the Wazuh Manager for analysis. The original events were also available through Wazuh Archives, allowing individual authentication attempts to be examined independently of generated alerts.
 
 <p align="left">
-  <img src="password-spraying-images/4776-wazuh.png" width="70%">
+  <img src="password-spraying-images/4776-wazuh.png" width="80%">
 </p>
 
 *Figure 2 — Collected Event ID 4776 records showing the target accounts, originating workstation, and authentication failure status.*
@@ -84,7 +84,7 @@ The rule inherits from the native Wazuh Windows audit failure rule (60104). PCRE
 The `no_log` option suppresses individual alerts while allowing matching events to be used by the correlation rule.
 
 <p align="left">
-  <img src="password-spraying-images/100120-rule.png" width="70%">
+  <img src="password-spraying-images/100120-rule.png" width="80%">
 </p>
 
 *Figure 3 — Rule 100120 configured to identify failed NTLM authentication attempts from the Kali workstation.*
@@ -106,7 +106,7 @@ The second rule correlates events previously matched by rule 100120.
 The `different_field` condition evaluates differences in the target account name across matched events. The rule is configured to generate an alert when the specified frequency threshold is reached within the configured time window.
 
 <p align="left">
-  <img src="password-spraying-images/100121-rule.png" width="70%">
+  <img src="password-spraying-images/100121-rule.png" width="80%">
 </p>
 
 *Figure 4 — Password Spraying correlation rule using event frequency, timeframe, and target account comparison.*
