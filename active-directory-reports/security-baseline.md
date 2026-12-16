@@ -23,7 +23,7 @@ The `GPO-Domain-Account-Policy` exists in the domain but has no configured links
 The Group Policy configuration was validated using Group Policy Results on both DC01 and WIN11-CLIENT.
 
 <p align="left">
-  <img src="security-baseline-images/group-policy-configuration.png" width="80%">
+  <img src="security-baseline-images/group-policy-configuration.png" width="70%">
 </p>
 
 *Figure 1 — Group Policy Configuration*
