@@ -20,7 +20,7 @@ The following documents describe the infrastructure, security configurations, an
 | [Network Architecture](/active-directory-reports/architecture.md) | Lab infrastructure and network design |
 | [Active Directory Structure](/active-directory-reports/ad-structure.md) | Domain organization, users, groups, and service accounts |
 | [Security Baseline](/active-directory-reports/security-baseline.md) | Group Policies, Windows security controls, and LAPS |
-| [Wazuh Monitoring](/active-directory-reports/wazuh-deployment.md) | SIEM deployment and Windows endpoint integration |
+| [Wazuh Deployment](/active-directory-reports/wazuh-deployment.md) | SIEM deployment and Windows endpoint integration |
 
 ## Detection Scenarios
 
