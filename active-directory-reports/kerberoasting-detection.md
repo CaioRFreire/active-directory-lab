@@ -37,7 +37,7 @@ Three standard Active Directory service accounts were created in the `Service Ac
 These accounts were created with domain administrative privileges and were used to generate Kerberos service ticket requests during the simulation.
 
 <p align="left">
-  <img src="kerberoasting-images/service-accounts.png" width="80%">
+  <img src="kerberoasting-images/service-accounts.png" width="100%">
 </p>
 
 *Figure 1 — Active Directory service accounts and their registered Service Principal Names (SPNs) used in the Kerberoasting simulation.*
@@ -59,7 +59,7 @@ impacket-GetUserSPNs 'ad.lab/user01' -dc-ip 192.168.50.20
 The command queried the domain for accounts associated with SPNs, allowing the configured SQL, web, and backup service accounts to be identified.
 
 <p align="left">
-  <img src="kerberoasting-images/spn-kali.png" width="80%">
+  <img src="kerberoasting-images/spn-kali.png" width="100%">
 </p>
 
 *Figure 2 - SPN enumeration performed from Kali Linux using Impacket GetUserSPNs with the standard domain account user01.*
@@ -85,19 +85,19 @@ The `-request-user` parameter specifies the account for which the service ticket
 The commands returned encrypted Kerberos service ticket material. No password cracking or offline password recovery was performed, as the objective was to generate and monitor the corresponding authentication events.
 
 <p align="left">
-  <img src="kerberoasting-images/kali-sql.png" width="80%">
+  <img src="kerberoasting-images/kali-sql.png" width="100%">
 </p>
 
 *Figure 3 - TGS request for the svc_sql service account using Impacket GetUserSPNs from Kali Linux.*
 
 <p align="left">
-  <img src="kerberoasting-images/kali-web.png" width="80%">
+  <img src="kerberoasting-images/kali-web.png" width="100%">
 </p>
 
 *Figure 4 - TGS request for the svc_web service account using Impacket GetUserSPNs from Kali Linux.*
 
 <p align="left">
-  <img src="kerberoasting-images/kali-backup.png" width="80%">
+  <img src="kerberoasting-images/kali-backup.png" width="100%">
 </p>
 
 *Figure 5 - TGS request for the svc_backup service account using Impacket GetUserSPNs from Kali Linux.*
