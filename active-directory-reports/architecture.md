@@ -25,25 +25,25 @@ Wazuh and Kali Linux have additional NAT interfaces, providing a separate networ
 | Kali Linux | eth0 | NAT | 10.0.2.15 |
 
 <p align="left">
-  <img src="architecture-images/wazuh-machine.png" width="70%">
+  <img src="architecture-images/wazuh-machine.png" width="80%">
 </p>
 
 *Figure 1 — Wazuh machine installed on Oracle VirtualBox*
 
 <p align="left">
-  <img src="architecture-images/kali-machine.png" width="70%">
+  <img src="architecture-images/kali-machine.png" width="80%">
 </p>
 
 *Figure 2 — Kali Linux machine installed on Oracle VirtualBox*
 
 <p align="left">
-  <img src="architecture-images/windows-server-machine.png" width="70%">
+  <img src="architecture-images/windows-server-machine.png" width="80%">
 </p>
 
 *Figure 3 — Windows Server 2022 machine installed on Oracle VirtualBox*
 
 <p align="left">
-  <img src="architecture-images/windows11-machine.png" width="70%">
+  <img src="architecture-images/windows11-machine.png" width="80%">
 </p>
 
 *Figure 4 — Windows 11 Enterprise installed on Oracle VirtualBox*
@@ -79,5 +79,5 @@ This architecture allows security activities to be simulated from Kali Linux whi
 ## 5. Architecture Diagram
 
 <p align="left">
-  <img src="architecture-images/adlab-network-diagram.png" width="70%">
+  <img src="architecture-images/adlab-network-diagram.png" width="60%">
 </p>
