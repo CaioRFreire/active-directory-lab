@@ -282,25 +282,25 @@ The permissions required to read and decrypt the managed password were also conf
 *Figure 19 — LAPS Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/password-backup-directory.png" width="70%">
+  <img src="security-baseline-images/password-backup-directory.png" width="50%">
 </p>
 
 *Figure 20 — Password backup directory*
 
 <p align="left">
-  <img src="security-baseline-images/enable-password-encrpytion.png" width="70%">
+  <img src="security-baseline-images/enable-password-encrpytion.png" width="50%">
 </p>
 
 *Figure 21 — Password encryption configuration*
 
 <p align="left">
-  <img src="security-baseline-images/configure-authorized-password-decryptors.png" width="70%">
+  <img src="security-baseline-images/configure-authorized-password-decryptors.png" width="50%">
 </p>
 
 *Figure 22 — Authorized password decryptors*
 
 <p align="left">
-  <img src="security-baseline-images/laps-password-settings.png" width="70%">
+  <img src="security-baseline-images/laps-password-settings.png" width="50%">
 </p>
 
 *Figure 23 — LAPS password settings*
