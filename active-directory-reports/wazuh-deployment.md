@@ -57,7 +57,7 @@ The collected events provide the telemetry used in the detection scenarios devel
 *Figure 3 — Windows EventChannel collection configuration*
 
 
-## 4. Monitoring Architecture
+## 4. Wazuh Architecture
 
 The following diagram represents the Wazuh monitoring architecture implemented in the laboratory.
 
