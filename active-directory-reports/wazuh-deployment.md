@@ -81,6 +81,6 @@ Each scenario includes its own implementation details, custom detection rules, t
 
 The scenarios report are available below:
 
-- [Scenario 1 — Password Spraying Detection](/password-spraying.md)
-- [Scenario 2 — Privileged Group Modification Detection](/privileged-group-modification.md)
-- [Scenario 3 — Kerberoasting Detection](/kerberoasting-detection.md)
+- [Scenario 1 — Password Spraying Detection](password-spraying.md)
+- [Scenario 2 — Privileged Group Modification Detection](privileged-group-modification.md)
+- [Scenario 3 — Kerberoasting Detection](kerberoasting-detection.md)
