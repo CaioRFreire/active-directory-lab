@@ -79,5 +79,5 @@ This architecture allows security activities to be simulated from Kali Linux whi
 ## 5. Architecture Diagram
 
 <p align="left">
-  <img src="architecture-images/adlab-network-diagram.png" width="60%">
+  <img src="architecture-images/adlab-network-diagram.png" width="70%">
 </p>
