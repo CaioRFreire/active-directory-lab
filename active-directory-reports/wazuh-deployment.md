@@ -62,7 +62,7 @@ The collected events provide the telemetry used in the detection scenarios devel
 The following diagram represents the Wazuh monitoring architecture implemented in the laboratory.
 
 <p align="left">
-  <img src="wazuh-deployment-images/wazuh-diagram.png" width="60%">
+  <img src="wazuh-deployment-images/wazuh-diagram.png" width="70%">
 </p>
 
 *Figure 4 — Wazuh diagram*
