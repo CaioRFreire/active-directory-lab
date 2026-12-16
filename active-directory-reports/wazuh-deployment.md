@@ -20,7 +20,7 @@ Wazuh Manager was deployed on an Ubuntu virtual machine connected to the interna
 The Manager provides centralized event processing and security monitoring for the connected Windows endpoints.
 
 <p align="left">
-  <img src="wazuh-deployment-images/wazuh-version.png" width="60%">
+  <img src="wazuh-deployment-images/wazuh-version.png" width="100%">
 </p>
 
 *Figure 1 — Wazuh Manager deployment and version*
@@ -39,7 +39,7 @@ The agents communicate with the Wazuh Manager over the internal `adlab` network 
 Windows Security events are collected through the Windows EventChannel.
 
 <p align="left">
-  <img src="wazuh-deployment-images/wazuh-endpoints.png" width="60%">
+  <img src="wazuh-deployment-images/wazuh-endpoints.png" width="70%">
 </p>
 
 *Figure 2 — Wazuh agents integrated with the Manager*
@@ -51,7 +51,7 @@ The collection configuration includes Windows Security events used to monitor au
 The collected events provide the telemetry used in the detection scenarios developed in this project.
 
 <p align="left">
-  <img src="wazuh-deployment-images/security-event-channel.png" width="60%">
+  <img src="wazuh-deployment-images/security-event-channel.png" width="70%">
 </p>
 
 *Figure 3 — Windows EventChannel collection configuration*
