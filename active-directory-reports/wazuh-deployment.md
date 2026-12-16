@@ -39,7 +39,7 @@ The agents communicate with the Wazuh Manager over the internal `adlab` network 
 Windows Security events are collected through the Windows EventChannel.
 
 <p align="left">
-  <img src="wazuh-deployment-images/wazuh-endpoints.png" width="70%">
+  <img src="wazuh-deployment-images/wazuh-endpoints.png" width="80%">
 </p>
 
 *Figure 2 — Wazuh agents integrated with the Manager*
@@ -51,7 +51,7 @@ The collection configuration includes Windows Security events used to monitor au
 The collected events provide the telemetry used in the detection scenarios developed in this project.
 
 <p align="left">
-  <img src="wazuh-deployment-images/security-event-channel.png" width="70%">
+  <img src="wazuh-deployment-images/security-event-channel.png" width="80%">
 </p>
 
 *Figure 3 — Windows EventChannel collection configuration*
