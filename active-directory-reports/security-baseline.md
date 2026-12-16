@@ -45,7 +45,7 @@ Windows Firewall is enabled across all three network profiles.
 The baseline blocks incoming connections by default while allowing outbound connections across the three profiles.
 
 <p align="left">
-  <img src="security-baseline-images/windows-firewall.png" width="50%">
+  <img src="security-baseline-images/windows-firewall.png" width="70%">
 </p>
 
 *Figure 2 — Windows Firewall Configurations*
@@ -66,13 +66,13 @@ The workstation baseline includes the following Microsoft Defender configuration
 These settings maintain Microsoft Defender protection and enable monitoring capabilities on the Windows workstation.
 
 <p align="left">
-  <img src="security-baseline-images/microsoft-defender.png" width="50%">
+  <img src="security-baseline-images/microsoft-defender.png" width="70%">
 </p>
 
 *Figure 3 — General Microsoft Defender Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/m-defender-real-time-protection.png" width="50%">
+  <img src="security-baseline-images/m-defender-real-time-protection.png" width="70%">
 </p>
 
 *Figure 4 — Microsoft Defender Real Time Protection Configuration*
@@ -101,43 +101,43 @@ Additional configurations include:
 These settings provide additional visibility into authentication, account management, process creation, and policy changes.
 
 <p align="left">
-  <img src="security-baseline-images/account-management.png" width="50%">
+  <img src="security-baseline-images/account-management.png" width="70%">
 </p>
 
 *Figure 5 — Account Management Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/detailed-tracking.png" width="50%">
+  <img src="security-baseline-images/detailed-tracking.png" width="70%">
 </p>
 
 *Figure 6 — Detailed Tracking Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/logon-logoff.png" width="50%">
+  <img src="security-baseline-images/logon-logoff.png" width="70%">
 </p>
 
 *Figure 7 — Log on and Log off Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/policy-change.png" width="50%">
+  <img src="security-baseline-images/policy-change.png" width="70%">
 </p>
 
 *Figure 8 — Policy Change Configuration*
 
 <p align="left">
-  <img src="security-baseline-images/security-options.png" width="50%">
+  <img src="security-baseline-images/security-options.png" width="70%">
 </p>
 
 *Figure 9 — Force audit policy subcategory settings to override category-level settings*
 
 <p align="left">
-  <img src="security-baseline-images/audit-process-creation.png" width="50%">
+  <img src="security-baseline-images/audit-process-creation.png" width="70%">
 </p>
 
 *Figure 10 — Include command-line in process creation event*
 
 <p align="left">
-  <img src="security-baseline-images/inactivity-limit.png" width="50%">
+  <img src="security-baseline-images/inactivity-limit.png" width="70%">
 </p>
 
 *Figure 11 — Machine time inactivity*
@@ -160,13 +160,13 @@ The effective membership was verified on WIN11-CLIENT and included:
 The `user05` account is a member of `GG-WS-Admins`, granting it local administrative access through group membership.
 
 <p align="left">
-  <img src="security-baseline-images/local-admin.png" width="50%">
+  <img src="security-baseline-images/local-admin.png" width="70%">
 </p>
 
 *Figure 12 — Administrators group members*
 
 <p align="left">
-  <img src="security-baseline-images/local-admin-validation.png" width="50%">
+  <img src="security-baseline-images/local-admin-validation.png" width="70%">
 </p>
 
 *Figure 13 — Local Administrators members validation using WIN11-CLIENT powershell*
@@ -190,13 +190,13 @@ The configuration was validated directly on DC01 using `auditpol`, confirming th
 These audit settings provide the Windows security telemetry used in the three detection scenarios developed in this project.
 
 <p align="left">
-  <img src="security-baseline-images/account-logon-2gpo.png" width="50%">
+  <img src="security-baseline-images/account-logon-2gpo.png" width="70%">
 </p>
 
 *Figure 14 — Account Logon Configurations in GPO-DomainController-Audit*
 
 <p align="left">
-  <img src="security-baseline-images/account-management-2gpo.png" width="50%">
+  <img src="security-baseline-images/account-management-2gpo.png" width="70%">
 </p>
 
 *Figure 15 — Account Management Configurations in GPO-DomainController-Audit*
@@ -219,7 +219,7 @@ The `Default Domain Policy` defines password, account lockout, and Kerberos sett
 The maximum password age is set to zero, meaning domain passwords do not have a time-based expiration requirement.
 
 <p align="left">
-  <img src="security-baseline-images/password-policy.png" width="50%">
+  <img src="security-baseline-images/password-policy.png" width="70%">
 </p>
 
 *Figure 16 — Password Policy Configurations*
@@ -233,7 +233,7 @@ The maximum password age is set to zero, meaning domain passwords do not have a 
 | Reset account lockout counter after | 15 minutes |
 
 <p align="left">
-  <img src="security-baseline-images/account-lockout-policy.png" width="50%">
+  <img src="security-baseline-images/account-lockout-policy.png" width="70%">
 </p>
 
 *Figure 17 — Account Lockout Policy Configurations*
@@ -251,7 +251,7 @@ The maximum password age is set to zero, meaning domain passwords do not have a 
 These settings define the domain's authentication and ticket lifetime policies.
 
 <p align="left">
-  <img src="security-baseline-images/kerberos-policy.png" width="50%">
+  <img src="security-baseline-images/kerberos-policy.png" width="70%">
 </p>
 
 *Figure 18 — Kerberos Policy Configurations*
@@ -276,31 +276,31 @@ The `GG-LAPS-Readers` security group is designated as the authorized password de
 The permissions required to read and decrypt the managed password were also configured and validated during implementation.
 
 <p align="left">
-  <img src="security-baseline-images/laps-configurations.png" width="50%">
+  <img src="security-baseline-images/laps-configurations.png" width="70%">
 </p>
 
 *Figure 19 — LAPS Configurations*
 
 <p align="left">
-  <img src="security-baseline-images/password-backup-directory.png" width="50%">
+  <img src="security-baseline-images/password-backup-directory.png" width="70%">
 </p>
 
 *Figure 20 — Password backup directory*
 
 <p align="left">
-  <img src="security-baseline-images/enable-password-encrpytion.png" width="50%">
+  <img src="security-baseline-images/enable-password-encrpytion.png" width="70%">
 </p>
 
 *Figure 21 — Password encryption configuration*
 
 <p align="left">
-  <img src="security-baseline-images/configure-authorized-password-decryptors.png" width="50%">
+  <img src="security-baseline-images/configure-authorized-password-decryptors.png" width="70%">
 </p>
 
 *Figure 22 — Authorized password decryptors*
 
 <p align="left">
-  <img src="security-baseline-images/laps-password-settings.png" width="50%">
+  <img src="security-baseline-images/laps-password-settings.png" width="70%">
 </p>
 
 *Figure 23 — LAPS password settings*
@@ -325,7 +325,7 @@ The password expiration timestamp was successfully retrieved without exposing th
 These results confirmed that the workstation processed the LAPS policy, updated its local Administrator password, and backed up the encrypted password to Active Directory.
 
 <p align="left">
-  <img src="security-baseline-images/laps-validation.png" width="50%">
+  <img src="security-baseline-images/laps-validation.png" width="70%">
 </p>
 
 *Figure 24 — LAPS validation in WIN11-CLIENT*
