@@ -5,7 +5,7 @@ A hands-on cybersecurity lab focused on Active Directory security, Windows harde
 ## Technologies Used
 
 - **Virtualization:** Oracle VirtualBox
-- **Operating Systems:** Windows Server 2022, Windows 11 Pro, Ubuntu, Kali Linux
+- **Operating Systems:** Windows Server 2022, Windows 11 Enterprise, Ubuntu, Kali Linux
 - **Identity & Administration:** Active Directory, Group Policy, Windows LAPS, PowerShell
 - **Security Monitoring:** Wazuh 4.14.10
 - **Security Testing:** Impacket
