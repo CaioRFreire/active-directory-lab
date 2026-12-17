@@ -130,7 +130,7 @@ The laboratory contains two computer accounts registered in Active Directory.
 | Computer | Operating System | Organizational Unit | DNS Hostname |
 |---|---|---|---|
 | DC01 | Windows Server 2022 | Domain Controllers | DC01.ad.lab |
-| WIN11-CLIENT | Windows 11 Pro | Workstations | WIN11-CLIENT.ad.lab |
+| WIN11-CLIENT | Windows 11 Enterprise | Workstations | WIN11-CLIENT.ad.lab |
 
 Both computers are enabled and joined to the `ad.lab` domain.
 
